@@ -1,0 +1,801 @@
+score,text,label
+4,ansiosa,positivo
+5,motivada,positivo
+3,ansiosa,neutro
+5,neutra,positivo
+5,animada,positivo
+2,exausta,negativo
+3,exausta,neutro
+3,motivada,neutro
+3,ansiosa,neutro
+5,ansiosa,positivo
+4,muito cansada,positivo
+3,animada,neutro
+5,neutra,positivo
+2,exausta,negativo
+4,muito cansada,positivo
+2,muito cansada,negativo
+4,motivada,positivo
+5,exausta,positivo
+1,motivada,negativo
+4,neutra,positivo
+2,muito cansada,negativo
+5,muito cansada,positivo
+4,animada,positivo
+1,neutra,negativo
+1,muito cansada,negativo
+3,neutra,neutro
+3,exausta,neutro
+2,ansiosa,negativo
+4,muito cansada,positivo
+4,animada,positivo
+3,exausta,neutro
+4,neutra,positivo
+4,motivada,positivo
+1,exausta,negativo
+3,muito cansada,neutro
+5,neutra,positivo
+3,ansiosa,neutro
+5,exausta,positivo
+1,muito cansada,negativo
+2,animada,negativo
+4,motivada,positivo
+1,neutra,negativo
+4,exausta,positivo
+2,exausta,negativo
+2,ansiosa,negativo
+1,ansiosa,negativo
+2,animada,negativo
+5,motivada,positivo
+2,animada,negativo
+4,muito cansada,positivo
+4,muito cansada,positivo
+4,animada,positivo
+4,motivada,positivo
+5,animada,positivo
+3,motivada,neutro
+1,motivada,negativo
+4,neutra,positivo
+2,motivada,negativo
+4,ansiosa,positivo
+2,motivada,negativo
+2,motivada,negativo
+4,motivada,positivo
+5,muito cansada,positivo
+2,ansiosa,negativo
+2,ansiosa,negativo
+4,animada,positivo
+2,neutra,negativo
+2,motivada,negativo
+4,exausta,positivo
+4,neutra,positivo
+1,neutra,negativo
+5,ansiosa,positivo
+5,neutra,positivo
+2,motivada,negativo
+5,motivada,positivo
+2,muito cansada,negativo
+1,motivada,negativo
+4,motivada,positivo
+4,ansiosa,positivo
+4,motivada,positivo
+5,muito cansada,positivo
+1,exausta,negativo
+5,ansiosa,positivo
+5,exausta,positivo
+1,ansiosa,negativo
+1,animada,negativo
+1,neutra,negativo
+1,animada,negativo
+4,motivada,positivo
+3,exausta,neutro
+3,motivada,neutro
+1,neutra,negativo
+3,ansiosa,neutro
+3,neutra,neutro
+1,muito cansada,negativo
+3,neutra,neutro
+5,muito cansada,positivo
+2,neutra,negativo
+2,muito cansada,negativo
+1,exausta,negativo
+4,motivada,positivo
+1,motivada,negativo
+4,animada,positivo
+2,motivada,negativo
+1,ansiosa,negativo
+5,neutra,positivo
+3,animada,neutro
+4,ansiosa,positivo
+3,ansiosa,neutro
+3,muito cansada,neutro
+1,motivada,negativo
+3,exausta,neutro
+5,exausta,positivo
+3,animada,neutro
+1,exausta,negativo
+5,neutra,positivo
+2,exausta,negativo
+3,animada,neutro
+1,exausta,negativo
+2,neutra,negativo
+2,muito cansada,negativo
+4,animada,positivo
+5,muito cansada,positivo
+3,muito cansada,neutro
+1,muito cansada,negativo
+4,ansiosa,positivo
+5,motivada,positivo
+4,ansiosa,positivo
+5,motivada,positivo
+5,muito cansada,positivo
+3,animada,neutro
+5,motivada,positivo
+4,neutra,positivo
+5,neutra,positivo
+3,exausta,neutro
+3,motivada,neutro
+4,animada,positivo
+2,ansiosa,negativo
+2,muito cansada,negativo
+5,exausta,positivo
+1,neutra,negativo
+5,ansiosa,positivo
+4,ansiosa,positivo
+4,muito cansada,positivo
+4,motivada,positivo
+4,neutra,positivo
+4,animada,positivo
+3,ansiosa,neutro
+2,muito cansada,negativo
+4,animada,positivo
+1,motivada,negativo
+1,neutra,negativo
+1,motivada,negativo
+1,ansiosa,negativo
+3,animada,neutro
+1,animada,negativo
+4,animada,positivo
+5,ansiosa,positivo
+1,ansiosa,negativo
+3,motivada,neutro
+3,exausta,neutro
+1,motivada,negativo
+5,neutra,positivo
+1,muito cansada,negativo
+3,animada,neutro
+2,exausta,negativo
+4,muito cansada,positivo
+3,exausta,neutro
+1,motivada,negativo
+4,ansiosa,positivo
+1,animada,negativo
+1,motivada,negativo
+2,muito cansada,negativo
+4,muito cansada,positivo
+4,muito cansada,positivo
+2,muito cansada,negativo
+3,muito cansada,neutro
+1,exausta,negativo
+5,motivada,positivo
+1,animada,negativo
+1,ansiosa,negativo
+3,ansiosa,neutro
+1,motivada,negativo
+2,motivada,negativo
+2,ansiosa,negativo
+4,ansiosa,positivo
+5,exausta,positivo
+1,neutra,negativo
+1,animada,negativo
+3,muito cansada,neutro
+2,neutra,negativo
+5,motivada,positivo
+4,ansiosa,positivo
+2,neutra,negativo
+4,animada,positivo
+3,motivada,neutro
+3,muito cansada,neutro
+1,muito cansada,negativo
+5,animada,positivo
+4,animada,positivo
+2,ansiosa,negativo
+3,muito cansada,neutro
+1,motivada,negativo
+1,neutra,negativo
+4,motivada,positivo
+3,exausta,neutro
+5,exausta,positivo
+3,animada,neutro
+4,ansiosa,positivo
+4,exausta,positivo
+3,muito cansada,neutro
+4,motivada,positivo
+3,motivada,neutro
+2,animada,negativo
+3,neutra,neutro
+3,animada,neutro
+4,neutra,positivo
+4,animada,positivo
+1,animada,negativo
+1,animada,negativo
+2,neutra,negativo
+1,neutra,negativo
+3,animada,neutro
+4,exausta,positivo
+1,ansiosa,negativo
+1,ansiosa,negativo
+2,ansiosa,negativo
+2,neutra,negativo
+3,neutra,neutro
+4,exausta,positivo
+2,ansiosa,negativo
+1,ansiosa,negativo
+4,animada,positivo
+4,neutra,positivo
+1,ansiosa,negativo
+2,motivada,negativo
+1,exausta,negativo
+4,motivada,positivo
+5,motivada,positivo
+5,exausta,positivo
+3,motivada,neutro
+1,ansiosa,negativo
+1,neutra,negativo
+3,exausta,neutro
+3,animada,neutro
+3,motivada,neutro
+4,exausta,positivo
+1,muito cansada,negativo
+4,muito cansada,positivo
+3,neutra,neutro
+1,ansiosa,negativo
+4,neutra,positivo
+4,neutra,positivo
+3,neutra,neutro
+1,neutra,negativo
+3,animada,neutro
+1,animada,negativo
+5,exausta,positivo
+2,muito cansada,negativo
+2,neutra,negativo
+2,exausta,negativo
+3,muito cansada,neutro
+5,motivada,positivo
+1,ansiosa,negativo
+4,animada,positivo
+1,motivada,negativo
+4,muito cansada,positivo
+1,motivada,negativo
+5,ansiosa,positivo
+4,muito cansada,positivo
+3,motivada,neutro
+1,animada,negativo
+1,animada,negativo
+4,exausta,positivo
+3,motivada,neutro
+3,neutra,neutro
+5,motivada,positivo
+3,muito cansada,neutro
+3,muito cansada,neutro
+3,motivada,neutro
+2,ansiosa,negativo
+5,animada,positivo
+1,muito cansada,negativo
+4,animada,positivo
+1,muito cansada,negativo
+5,exausta,positivo
+4,neutra,positivo
+5,muito cansada,positivo
+3,animada,neutro
+4,exausta,positivo
+3,muito cansada,neutro
+1,ansiosa,negativo
+1,neutra,negativo
+4,muito cansada,positivo
+4,exausta,positivo
+5,ansiosa,positivo
+5,motivada,positivo
+3,exausta,neutro
+4,exausta,positivo
+1,ansiosa,negativo
+5,exausta,positivo
+5,ansiosa,positivo
+1,muito cansada,negativo
+5,ansiosa,positivo
+3,ansiosa,neutro
+4,neutra,positivo
+1,ansiosa,negativo
+4,ansiosa,positivo
+5,motivada,positivo
+5,muito cansada,positivo
+1,neutra,negativo
+3,motivada,neutro
+2,animada,negativo
+1,muito cansada,negativo
+2,muito cansada,negativo
+2,animada,negativo
+3,ansiosa,neutro
+2,motivada,negativo
+2,exausta,negativo
+3,neutra,neutro
+2,exausta,negativo
+2,animada,negativo
+2,muito cansada,negativo
+1,muito cansada,negativo
+1,neutra,negativo
+1,muito cansada,negativo
+3,muito cansada,neutro
+5,neutra,positivo
+2,motivada,negativo
+2,motivada,negativo
+3,neutra,neutro
+2,animada,negativo
+1,muito cansada,negativo
+5,muito cansada,positivo
+4,animada,positivo
+2,motivada,negativo
+1,ansiosa,negativo
+4,ansiosa,positivo
+5,ansiosa,positivo
+4,motivada,positivo
+1,motivada,negativo
+4,animada,positivo
+3,muito cansada,neutro
+4,animada,positivo
+2,animada,negativo
+2,motivada,negativo
+3,ansiosa,neutro
+1,exausta,negativo
+2,muito cansada,negativo
+5,motivada,positivo
+2,ansiosa,negativo
+2,exausta,negativo
+1,exausta,negativo
+4,motivada,positivo
+2,neutra,negativo
+3,muito cansada,neutro
+4,exausta,positivo
+5,motivada,positivo
+1,motivada,negativo
+5,ansiosa,positivo
+4,neutra,positivo
+4,muito cansada,positivo
+4,animada,positivo
+5,ansiosa,positivo
+4,exausta,positivo
+5,exausta,positivo
+4,ansiosa,positivo
+3,motivada,neutro
+4,exausta,positivo
+5,neutra,positivo
+2,muito cansada,negativo
+4,neutra,positivo
+2,exausta,negativo
+3,animada,neutro
+1,muito cansada,negativo
+3,muito cansada,neutro
+4,ansiosa,positivo
+2,ansiosa,negativo
+2,animada,negativo
+5,motivada,positivo
+2,muito cansada,negativo
+5,animada,positivo
+1,ansiosa,negativo
+4,ansiosa,positivo
+5,muito cansada,positivo
+1,neutra,negativo
+2,exausta,negativo
+2,ansiosa,negativo
+1,motivada,negativo
+2,motivada,negativo
+1,ansiosa,negativo
+5,neutra,positivo
+5,neutra,positivo
+1,animada,negativo
+5,motivada,positivo
+5,animada,positivo
+5,motivada,positivo
+3,exausta,neutro
+4,exausta,positivo
+2,muito cansada,negativo
+3,animada,neutro
+5,ansiosa,positivo
+1,animada,negativo
+5,ansiosa,positivo
+4,neutra,positivo
+5,animada,positivo
+1,neutra,negativo
+4,exausta,positivo
+5,exausta,positivo
+4,muito cansada,positivo
+2,animada,negativo
+2,neutra,negativo
+5,ansiosa,positivo
+4,exausta,positivo
+1,exausta,negativo
+5,ansiosa,positivo
+2,neutra,negativo
+2,neutra,negativo
+5,animada,positivo
+4,animada,positivo
+2,motivada,negativo
+4,motivada,positivo
+2,muito cansada,negativo
+2,exausta,negativo
+3,animada,neutro
+2,neutra,negativo
+1,ansiosa,negativo
+5,neutra,positivo
+5,exausta,positivo
+4,motivada,positivo
+2,neutra,negativo
+1,muito cansada,negativo
+4,exausta,positivo
+3,motivada,neutro
+4,ansiosa,positivo
+4,motivada,positivo
+2,muito cansada,negativo
+3,exausta,neutro
+4,ansiosa,positivo
+1,muito cansada,negativo
+1,motivada,negativo
+5,muito cansada,positivo
+3,exausta,neutro
+3,animada,neutro
+5,muito cansada,positivo
+4,muito cansada,positivo
+3,motivada,neutro
+1,motivada,negativo
+1,ansiosa,negativo
+2,motivada,negativo
+3,neutra,neutro
+4,exausta,positivo
+5,exausta,positivo
+5,animada,positivo
+4,animada,positivo
+2,exausta,negativo
+5,animada,positivo
+3,ansiosa,neutro
+2,motivada,negativo
+3,exausta,neutro
+1,animada,negativo
+2,exausta,negativo
+5,neutra,positivo
+2,muito cansada,negativo
+2,motivada,negativo
+2,exausta,negativo
+2,muito cansada,negativo
+3,animada,neutro
+1,muito cansada,negativo
+4,motivada,positivo
+2,exausta,negativo
+5,neutra,positivo
+2,animada,negativo
+5,exausta,positivo
+3,motivada,neutro
+5,animada,positivo
+4,ansiosa,positivo
+1,muito cansada,negativo
+5,motivada,positivo
+5,ansiosa,positivo
+1,exausta,negativo
+4,neutra,positivo
+2,animada,negativo
+5,muito cansada,positivo
+1,animada,negativo
+3,exausta,neutro
+1,animada,negativo
+3,muito cansada,neutro
+4,exausta,positivo
+2,animada,negativo
+1,neutra,negativo
+5,motivada,positivo
+4,exausta,positivo
+1,motivada,negativo
+5,exausta,positivo
+1,neutra,negativo
+3,motivada,neutro
+1,ansiosa,negativo
+1,muito cansada,negativo
+1,ansiosa,negativo
+4,animada,positivo
+1,neutra,negativo
+5,ansiosa,positivo
+3,exausta,neutro
+3,animada,neutro
+1,animada,negativo
+4,ansiosa,positivo
+4,ansiosa,positivo
+5,neutra,positivo
+1,muito cansada,negativo
+3,ansiosa,neutro
+4,ansiosa,positivo
+1,motivada,negativo
+4,exausta,positivo
+4,motivada,positivo
+3,motivada,neutro
+2,animada,negativo
+5,muito cansada,positivo
+5,exausta,positivo
+3,neutra,neutro
+4,neutra,positivo
+1,ansiosa,negativo
+4,ansiosa,positivo
+3,neutra,neutro
+5,ansiosa,positivo
+4,muito cansada,positivo
+5,motivada,positivo
+1,ansiosa,negativo
+5,animada,positivo
+5,ansiosa,positivo
+2,exausta,negativo
+2,muito cansada,negativo
+2,exausta,negativo
+5,exausta,positivo
+3,animada,neutro
+5,muito cansada,positivo
+3,muito cansada,neutro
+3,muito cansada,neutro
+2,muito cansada,negativo
+4,muito cansada,positivo
+1,animada,negativo
+2,ansiosa,negativo
+2,exausta,negativo
+4,muito cansada,positivo
+1,ansiosa,negativo
+5,ansiosa,positivo
+5,exausta,positivo
+2,animada,negativo
+1,neutra,negativo
+2,neutra,negativo
+3,ansiosa,neutro
+2,motivada,negativo
+2,motivada,negativo
+5,exausta,positivo
+5,neutra,positivo
+5,ansiosa,positivo
+3,animada,neutro
+5,neutra,positivo
+1,ansiosa,negativo
+4,ansiosa,positivo
+1,muito cansada,negativo
+1,animada,negativo
+5,muito cansada,positivo
+4,exausta,positivo
+4,muito cansada,positivo
+4,muito cansada,positivo
+3,neutra,neutro
+5,motivada,positivo
+4,ansiosa,positivo
+3,animada,neutro
+2,muito cansada,negativo
+2,animada,negativo
+3,motivada,neutro
+3,motivada,neutro
+5,muito cansada,positivo
+5,exausta,positivo
+2,muito cansada,negativo
+4,neutra,positivo
+2,ansiosa,negativo
+4,exausta,positivo
+4,muito cansada,positivo
+5,animada,positivo
+1,exausta,negativo
+1,exausta,negativo
+3,muito cansada,neutro
+5,exausta,positivo
+4,animada,positivo
+1,motivada,negativo
+4,exausta,positivo
+1,motivada,negativo
+1,animada,negativo
+1,muito cansada,negativo
+5,ansiosa,positivo
+2,exausta,negativo
+4,ansiosa,positivo
+5,animada,positivo
+5,exausta,positivo
+5,motivada,positivo
+5,neutra,positivo
+5,ansiosa,positivo
+3,exausta,neutro
+4,ansiosa,positivo
+5,exausta,positivo
+4,muito cansada,positivo
+3,motivada,neutro
+3,ansiosa,neutro
+4,neutra,positivo
+1,neutra,negativo
+2,animada,negativo
+1,exausta,negativo
+1,ansiosa,negativo
+1,animada,negativo
+5,ansiosa,positivo
+3,exausta,neutro
+1,neutra,negativo
+3,muito cansada,neutro
+4,neutra,positivo
+2,animada,negativo
+4,motivada,positivo
+4,muito cansada,positivo
+5,animada,positivo
+2,exausta,negativo
+4,muito cansada,positivo
+4,animada,positivo
+2,exausta,negativo
+2,neutra,negativo
+4,motivada,positivo
+2,exausta,negativo
+4,ansiosa,positivo
+4,exausta,positivo
+5,exausta,positivo
+1,motivada,negativo
+4,ansiosa,positivo
+3,animada,neutro
+1,animada,negativo
+1,exausta,negativo
+1,ansiosa,negativo
+5,ansiosa,positivo
+4,motivada,positivo
+5,neutra,positivo
+4,animada,positivo
+5,motivada,positivo
+5,muito cansada,positivo
+3,animada,neutro
+5,motivada,positivo
+2,animada,negativo
+3,neutra,neutro
+5,muito cansada,positivo
+1,neutra,negativo
+2,muito cansada,negativo
+2,exausta,negativo
+2,motivada,negativo
+3,muito cansada,neutro
+5,neutra,positivo
+5,animada,positivo
+1,muito cansada,negativo
+1,motivada,negativo
+2,muito cansada,negativo
+1,ansiosa,negativo
+3,animada,neutro
+5,motivada,positivo
+2,motivada,negativo
+1,exausta,negativo
+3,neutra,neutro
+3,exausta,neutro
+1,motivada,negativo
+5,animada,positivo
+1,muito cansada,negativo
+2,muito cansada,negativo
+1,animada,negativo
+3,motivada,neutro
+1,muito cansada,negativo
+5,muito cansada,positivo
+4,muito cansada,positivo
+1,neutra,negativo
+5,neutra,positivo
+5,ansiosa,positivo
+3,exausta,neutro
+5,animada,positivo
+5,animada,positivo
+5,animada,positivo
+5,ansiosa,positivo
+2,neutra,negativo
+2,motivada,negativo
+3,motivada,neutro
+1,ansiosa,negativo
+5,motivada,positivo
+1,animada,negativo
+1,exausta,negativo
+3,muito cansada,neutro
+5,neutra,positivo
+5,neutra,positivo
+4,ansiosa,positivo
+1,neutra,negativo
+1,animada,negativo
+2,motivada,negativo
+4,animada,positivo
+2,ansiosa,negativo
+2,animada,negativo
+2,motivada,negativo
+3,exausta,neutro
+3,ansiosa,neutro
+2,exausta,negativo
+4,muito cansada,positivo
+1,exausta,negativo
+4,muito cansada,positivo
+5,muito cansada,positivo
+3,exausta,neutro
+1,ansiosa,negativo
+1,motivada,negativo
+5,animada,positivo
+5,animada,positivo
+2,motivada,negativo
+3,muito cansada,neutro
+3,muito cansada,neutro
+4,ansiosa,positivo
+2,neutra,negativo
+2,exausta,negativo
+2,muito cansada,negativo
+2,animada,negativo
+3,ansiosa,neutro
+3,exausta,neutro
+2,ansiosa,negativo
+4,exausta,positivo
+1,exausta,negativo
+1,motivada,negativo
+4,muito cansada,positivo
+2,ansiosa,negativo
+3,ansiosa,neutro
+1,motivada,negativo
+5,animada,positivo
+5,animada,positivo
+4,muito cansada,positivo
+2,muito cansada,negativo
+1,neutra,negativo
+2,motivada,negativo
+1,animada,negativo
+4,exausta,positivo
+4,ansiosa,positivo
+5,muito cansada,positivo
+2,ansiosa,negativo
+5,ansiosa,positivo
+2,neutra,negativo
+5,animada,positivo
+3,muito cansada,neutro
+3,ansiosa,neutro
+3,muito cansada,neutro
+3,exausta,neutro
+1,neutra,negativo
+3,exausta,neutro
+4,muito cansada,positivo
+4,muito cansada,positivo
+1,animada,negativo
+3,ansiosa,neutro
+3,ansiosa,neutro
+3,exausta,neutro
+5,neutra,positivo
+2,motivada,negativo
+5,ansiosa,positivo
+2,animada,negativo
+3,exausta,neutro
+3,exausta,neutro
+5,motivada,positivo
+5,animada,positivo
+2,neutra,negativo
+4,animada,positivo
+2,neutra,negativo
+5,animada,positivo
+5,animada,positivo
+1,muito cansada,negativo
+5,exausta,positivo
+1,animada,negativo
+4,motivada,positivo
+2,animada,negativo
+2,ansiosa,negativo
+1,exausta,negativo
+2,ansiosa,negativo
+5,exausta,positivo
+3,ansiosa,neutro
+1,animada,negativo
+2,animada,negativo
+1,muito cansada,negativo
+1,motivada,negativo
+3,ansiosa,neutro
+5,neutra,positivo
+1,muito cansada,negativo
+2,ansiosa,negativo
+4,ansiosa,positivo
+1,muito cansada,negativo
+1,animada,negativo
+3,ansiosa,neutro
+5,animada,positivo
+4,muito cansada,positivo
+2,animada,negativo
+4,exausta,positivo
+2,neutra,negativo
+5,ansiosa,positivo
+2,motivada,negativo
+3,neutra,neutro
+3,animada,neutro

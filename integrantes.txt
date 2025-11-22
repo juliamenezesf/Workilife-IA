@@ -1,0 +1,12 @@
+Global Solution - Artificial Intelligence & Chatbot
+
+Integrantes:
+- Júlia Menezes – RM 565568 – 1TDSPV
+- Pedro Henrique Costa - RM559932 - 1TDSPV
+
+Links dos notebooks (Google Colab):
+Notebook 1 - Classificação de Humor:
+https://colab.research.google.com/drive/1wW3mzWLIFDh7vaZi6ucYYewf9XvL8SSB?usp=sharing
+
+Notebook 2 - Regressão de Estresse:
+https://colab.research.google.com/drive/1ZIT3RR89FIQvJGQfrijiL5we2HNRGwPq?usp=sharing
